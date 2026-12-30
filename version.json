@@ -1,0 +1,9 @@
+{
+  "version": "5.2",
+  "tag": "v5.2",
+  "patch_file": "lc_helper_patch_v5.2.zip",
+  "full_file": "LC助手_v5.2_by泽雅.zip",
+  "patch_size": 104479,
+  "sha256": "389f0674461ab2f2d26a2621998978da1609473b5b85d31be848d05fa01b1ec5",
+  "notes": "- 新增：内置一键自动更新（启动自动检测新版本，顶部新增「检查更新」按钮，支持多线路自动回退与 SHA256 安全校验，增量包仅约 120KB 秒级升级）。"
+}
